@@ -1,0 +1,52 @@
+{
+  "model": "Multinomial Naive Bayes",
+  "trainingConversations": 279,
+  "sourceConversations": 300,
+  "evaluation": "5-fold grouped cross-validation on first customer turns",
+  "evaluated": 279,
+  "correct": 232,
+  "accuracy": 83,
+  "accepted": 203,
+  "acceptedCorrect": 199,
+  "acceptedAccuracy": 98,
+  "perClass": {
+    "redirect": {
+      "total": 18,
+      "correct": 0
+    },
+    "rto": {
+      "total": 26,
+      "correct": 22
+    },
+    "reattempt": {
+      "total": 97,
+      "correct": 97
+    },
+    "close_politely": {
+      "total": 20,
+      "correct": 10
+    },
+    "prepaid": {
+      "total": 31,
+      "correct": 31
+    },
+    "no_promise": {
+      "total": 17,
+      "correct": 16
+    },
+    "address_update": {
+      "total": 55,
+      "correct": 55
+    },
+    "opt_out": {
+      "total": 15,
+      "correct": 1
+    }
+  },
+  "limitations": [
+    "Pilot examples informed the surrounding rules.",
+    "Folds group identical masked inputs, but related templates may still overlap.",
+    "Scores are uncalibrated and do not authorize TMS actions.",
+    "Empty conversations are handled by the reminder workflow and excluded."
+  ]
+}

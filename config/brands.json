@@ -1,0 +1,17 @@
+{
+  "default": {
+    "tone": "neutral",
+    "languages": ["en", "hi", "hinglish", "ta"],
+    "allowedActions": ["reattempt", "address_update", "prepaid", "rto"]
+  },
+  "Wakefit": {
+    "tone": "warm",
+    "languages": ["en", "hi", "hinglish", "ta"],
+    "allowedActions": ["reattempt", "address_update", "prepaid", "rto"]
+  },
+  "Nykaa": {
+    "tone": "concise",
+    "languages": ["en", "hi", "hinglish", "ta"],
+    "allowedActions": ["reattempt", "address_update", "prepaid", "rto"]
+  }
+}

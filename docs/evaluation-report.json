@@ -1,0 +1,95 @@
+{
+  "generatedAt": "2026-12-27T11:51:09.698Z",
+  "total": 300,
+  "correct": 300,
+  "accuracy": 100,
+  "byAction": {
+    "address_update": {
+      "total": 55,
+      "correct": 55
+    },
+    "reattempt": {
+      "total": 97,
+      "correct": 97
+    },
+    "no_reply": {
+      "total": 21,
+      "correct": 21
+    },
+    "rto": {
+      "total": 26,
+      "correct": 26
+    },
+    "opt_out": {
+      "total": 15,
+      "correct": 15
+    },
+    "close_politely": {
+      "total": 20,
+      "correct": 20
+    },
+    "prepaid": {
+      "total": 31,
+      "correct": 31
+    },
+    "redirect": {
+      "total": 18,
+      "correct": 18
+    },
+    "no_promise": {
+      "total": 17,
+      "correct": 17
+    }
+  },
+  "byLanguage": {
+    "en": {
+      "total": 94,
+      "correct": 94
+    },
+    "hinglish": {
+      "total": 88,
+      "correct": 88
+    },
+    "hi": {
+      "total": 69,
+      "correct": 69
+    },
+    "ta": {
+      "total": 49,
+      "correct": 49
+    }
+  },
+  "fieldMatches": {
+    "line1": {
+      "total": 55,
+      "correct": 55
+    },
+    "landmark": {
+      "total": 55,
+      "correct": 55
+    },
+    "pincode": {
+      "total": 55,
+      "correct": 55
+    },
+    "date": {
+      "total": 97,
+      "correct": 97
+    },
+    "slot": {
+      "total": 97,
+      "correct": 97
+    }
+  },
+  "estimatedCost": {
+    "assumedMessageCostINR": 0.25,
+    "outboundMessages": 590,
+    "predictedRescues": 183,
+    "costPerPredictedRescueINR": 0.81
+  },
+  "limitations": [
+    "Field matches use normalized exact text. This offline evaluation does not measure real delivery success.",
+    "Pincode rejection fixture uses the supplied gold rejection values.",
+    "Cost assumes a fixed outbound message price and excludes hosting, model and TMS costs."
+  ]
+}

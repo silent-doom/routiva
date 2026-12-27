@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 365" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <pattern id="blocks" width="66" height="52" patternUnits="userSpaceOnUse" patternTransform="rotate(-17 320 180)">
+  <path d="M0 0H66V52H0Z" fill="none" stroke="#436077" stroke-width="1.3"/>
+  <path d="M9 8h19v15H9zM36 8h22v15H36zM9 31h22v13H9zM39 31h19v13H39z" fill="#304b61" stroke="#3c576b" stroke-width=".7"/>
+ </pattern>
+ <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#80a7a6" opacity=".3"/></pattern>
+</defs>
+<path fill="#27445d" d="M0 0h640v365H0z"/>
+<path fill="url(#blocks)" opacity=".8" d="M0 0h640v365H0z"/>
+<path d="M-30 293C104 272 139 161 242 151S412 164 477 86 577 33 682 13" fill="none" stroke="#1d374c" stroke-width="26"/>
+<path d="M-30 293C104 272 139 161 242 151S412 164 477 86 577 33 682 13" fill="none" stroke="#557086" stroke-width="1.5"/>
+<path d="M-17 60C109 111 148 104 210 178S341 285 452 297 584 332 674 381" fill="none" stroke="#1d374c" stroke-width="17"/>
+<path d="M-17 60C109 111 148 104 210 178S341 285 452 297 584 332 674 381" fill="none" stroke="#557086" stroke-width="1.3"/>
+<path d="M-9 213C86 199 103 207 173 250S264 335 304 379" fill="none" stroke="#1b394c" stroke-width="13"/>
+<path d="M435 -20c-27 60-8 96 32 128s54 70 35 106-8 99 30 166" fill="none" stroke="#355d71" stroke-width="21"/>
+<path d="M435 -20c-27 60-8 96 32 128s54 70 35 106-8 99 30 166" fill="none" stroke="#477488" stroke-width="1.2"/>
+<path d="M0 0h640v365H0z" fill="url(#dots)" opacity=".5"/>
+<!-- A schematic recovery route -->
+<path d="M105 244l69-21 29-56 80-25 43 21 71-22 53-56 77-24" fill="none" stroke="#182f40" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M105 244l69-21 29-56 80-25 43 21 71-22 53-56 77-24" fill="none" stroke="#71bbb2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#27445d" stroke="#b8e2d9" stroke-width="3"><circle cx="105" cy="244" r="10"/><circle cx="283" cy="142" r="10"/><circle cx="527" cy="61" r="10"/></g>
+<g fill="#efe9d5"><circle cx="105" cy="244" r="3"/><circle cx="283" cy="142" r="3"/><circle cx="527" cy="61" r="3"/></g>
+<g font-family="Arial,sans-serif" font-size="9" letter-spacing="1.4" fill="#abc7c5"><text x="78" y="272">NDR</text><text x="251" y="122">CONTACT</text><text x="547" y="65">RESOLVE</text></g>
+</svg>
