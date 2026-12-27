@@ -99,7 +99,7 @@ The application uses a simulated messaging channel. Production delivery, actual 
 
 ## AI usage log
 
-Codex assisted with planning, implementation, tests and documentation. Optional model guidance is disabled unless configured. See the AI usage log for details.
+An AI coding assistant assisted with planning, implementation, tests and documentation. Optional model guidance is disabled unless configured. See the AI usage log for details.
 
 ## Test access
 
